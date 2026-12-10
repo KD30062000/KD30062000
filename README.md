@@ -1,59 +1,36 @@
-# Hi, I'm Koushik Das 👋
+<h1 align="center">Hi, I'm Koushik Das 👋</h1>
+<p align="center"><strong>Software Engineer | Full-Stack Developer</strong></p>
+<p align="center">Building scalable applications, reliable APIs and intuitive user experiences.</p>
+<p align="center"><a href="https://github.com/KD30062000/portfolio_recent"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"></a></p>
 
-### Software Engineer | Full-Stack Development | Backend Systems | AI Engineering
+## 👨‍💻 About Me
 
-I'm a Software Engineer with experience building scalable full-stack applications, backend APIs, and automation solutions.
+- Former SDE-1 at Karbon Business, building fintech and accounting applications.
+- MCA graduate from Christ University, Bangalore.
+- Interested in backend architecture, system design and AI-powered applications.
+- Open to software engineering opportunities.
 
-Previously, I worked as an **SDE-1 at Karbon Business**, contributing to fintech and accounting applications using React, Next.js, TypeScript, Python, and PostgreSQL.
+## ⚡ Technologies & Tools
 
-### 🚀 Engineering Highlights
+**Languages**
 
-- Built reusable React data-table architecture across 6 application screens, supporting approximately 5,000 records with virtualization and cursor-based pagination.
-- Developed 15+ APIs supporting invoice generation and business workflows.
-- Optimized API response times from approximately 70–80 ms to 5–7 ms through caching.
-- Built and maintained 150+ Playwright E2E tests, achieving approximately 88% coverage.
-- Integrated GPT-powered invoice extraction with event-driven processing and user review workflows.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### 🛠️ Tech Stack
+**Frontend & Backend**
 
-**Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Django REST](https://img.shields.io/badge/Django%20REST-A30000?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Backend:** Python, Django, Django REST Framework, FastAPI, Node.js
+**Database, Cloud & Testing**
 
-**Database:** PostgreSQL, Redis, Prisma
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**DevOps:** Docker, AWS, Nginx, GitHub Actions
+## 🚀 Featured Projects
 
-**Testing:** Playwright, Allure, Pytest
+| Project | Description |
+| --- | --- |
+| [**Portfolio**](https://github.com/KD30062000/portfolio_recent) | Personal developer portfolio showcasing my skills and projects. |
+| [**System Design Lab**](https://github.com/KD30062000/system-design-lab) | Hands-on experiments in scalability, Docker and load balancing. |
 
-**AI:** OpenAI APIs, RAG, Vector Databases, LLM Integration
+---
 
-### 💻 Featured Projects
-
-**[AI Test Analyser](https://github.com/KD30062000/AI-Test-Analyser)**
-
-AI-assisted Playwright test failure diagnosis using Gemini, Docker and Allure reporting.
-
-**[Legal AI Processor](https://github.com/KD30062000/legal-ai-processor)**
-
-Backend services for AI-assisted legal document processing.
-
-**[System Design Lab](https://github.com/KD30062000/system-design-lab)**
-
-Hands-on experiments in system scalability, Docker and load balancing.
-
-**[Full-Stack Deployment](https://github.com/KD30062000/Fullstack-Deployment)**
-
-Next.js and FastAPI application with a deployment-oriented architecture.
-
-### 📚 Currently Exploring
-
-- Data Structures and Algorithms
-- High-Level and Low-Level System Design
-- Distributed Systems and Backend Architecture
-- AI-powered Developer Tools
-
-### 🤝 Let's Connect
-
-- GitHub: [KD30062000](https://github.com/KD30062000)
-- Open to Software Engineering opportunities in Frontend, Backend and Full-Stack Development.
+<p align="center"><em>Always learning. Always building.</em></p>
