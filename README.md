@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Koushik Das 👋</h1>
 <p align="center"><strong>Software Engineer | Full-Stack Developer</strong></p>
 <p align="center">Building scalable applications, reliable APIs and intuitive user experiences.</p>
-<p align="center"><a href="https://github.com/KD30062000/portfolio_recent"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"></a></p>
+<p align="center"><a href="https://portfolio-recent.netlify.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"></a></p>
 
 ## 👨‍💻 About Me
 
@@ -28,7 +28,7 @@
 
 | Project | Description |
 | --- | --- |
-| [**Portfolio**](https://github.com/KD30062000/portfolio_recent) | Personal developer portfolio showcasing my skills and projects. |
+| [**Portfolio**](https://portfolio-recent.netlify.app) · [Source](https://github.com/KD30062000/portfolio_recent) | Personal developer portfolio showcasing my skills and projects. |
 | [**System Design Lab**](https://github.com/KD30062000/system-design-lab) | Hands-on experiments in scalability, Docker and load balancing. |
 
 ---
