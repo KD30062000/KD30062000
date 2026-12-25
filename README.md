@@ -1,36 +1,58 @@
-<h1 align="center">Hi, I'm Koushik Das 👋</h1>
-<p align="center"><strong>Software Engineer | Full-Stack Developer</strong></p>
-<p align="center">Building scalable applications, reliable APIs and intuitive user experiences.</p>
-<p align="center"><a href="https://portfolio-recent.netlify.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"></a></p>
+# Koushik Das
 
-## 👨‍💻 About Me
+**Software Engineer · Backend & Full-Stack · Creator of SeedUndo**
 
-- Former SDE-1 at Karbon Business, building fintech and accounting applications.
-- MCA graduate from Christ University, Bangalore.
-- Interested in backend architecture, system design and AI-powered applications.
-- Open to software engineering opportunities.
+I build reliable backend services, developer tools and full-stack applications. Previously SDE I at Karbon Business (YC & Ramp-backed fintech), with 2+ years of full-time software engineering experience. MCA, Christ University, Bangalore.
 
-## ⚡ Technologies & Tools
+[LinkedIn](https://www.linkedin.com/in/koushikdas-sde/) · [Portfolio](https://portfolio-recent.netlify.app) · [SeedUndo on PyPI](https://pypi.org/project/seedundo/)
 
-**Languages**
+## Open-source spotlight: SeedUndo
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+[![PyPI](https://img.shields.io/pypi/v/seedundo)](https://pypi.org/project/seedundo/)
+[![CI](https://github.com/KD30062000/seedundo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/KD30062000/seedundo/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/KD30062000/seedundo/blob/main/LICENSE)
 
-**Frontend & Backend**
+I designed, built and published **[SeedUndo](https://github.com/KD30062000/seedundo)**, an open-source Python library for tracking and selectively undoing committed database seed batches in disposable development and test databases.
 
-![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Django REST](https://img.shields.io/badge/Django%20REST-A30000?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
+- Named seed batches, foreign-key dependency handling, conflict detection and dry-run previews.
+- Transactional undo, concurrency protection and idempotency across SQLite and PostgreSQL.
+- Python API and CLI, automated tests, GitHub Actions CI and PyPI Trusted Publishing.
 
-**Database, Cloud & Testing**
+```bash
+pip install seedundo
+```
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+[Explore the repository and quickstart](https://github.com/KD30062000/seedundo) · [Report an issue](https://github.com/KD30062000/seedundo/issues)
 
-## 🚀 Featured Projects
+## Engineering highlights
 
-| Project | Description |
+- Developed 15+ REST APIs for fintech and accounting workflows.
+- Reduced cash-flow API latency from approximately 70–80 ms to 5–7 ms through caching and optimization.
+- Implemented durable accounting integration workflows with Temporal.
+- Built automated regression testing infrastructure with 150+ Playwright tests and 88% test coverage.
+- Delivered event-driven document processing and full-stack features across business modules.
+
+## Selected projects
+
+| Project | What it demonstrates |
 | --- | --- |
-| [**Portfolio**](https://portfolio-recent.netlify.app) · [Source](https://github.com/KD30062000/portfolio_recent) | Personal developer portfolio showcasing my skills and projects. |
-| [**System Design Lab**](https://github.com/KD30062000/system-design-lab) | Hands-on experiments in scalability, Docker and load balancing. |
+| [SeedUndo](https://github.com/KD30062000/seedundo) | Python package development, SQLAlchemy, database transactions, concurrency and release automation. |
+| [AI Test Analyser](https://github.com/KD30062000/AI-Test-Analyser) | Playwright failure triage using Gemini, Allure, Docker and GitHub Actions. [View report](https://kd30062000.github.io/AI-Test-Analyser/). |
+| [Complaint Management System](https://github.com/KD30062000/complaint-management-system_using_Temporal) | FastAPI microservices, structured LLM extraction, PostgreSQL persistence and exploration of durable workflows. |
+| [System Design Lab](https://github.com/KD30062000/system-design-lab) | Practical experiments with Nginx, load balancing, Docker and service failure scenarios. |
+| [Developer Portfolio](https://portfolio-recent.netlify.app) | Personal portfolio and selected work. [Source](https://github.com/KD30062000/portfolio_recent). |
 
----
+## Technical toolkit
 
-<p align="center"><em>Always learning. Always building.</em></p>
+| Area | Technologies |
+| --- | --- |
+| Backend | Python, Django, Django REST Framework, FastAPI, REST APIs, Temporal |
+| Databases | PostgreSQL, SQLite, SQLAlchemy, Prisma, Redis |
+| Frontend | JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| Infrastructure & quality | Docker, AWS (EC2/S3), Nginx, GitHub Actions, pytest, Playwright |
+
+## Connect
+
+I'm open to backend and full-stack software engineering opportunities and technical discussions around developer tooling, distributed systems and database engineering.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/koushikdas-sde/)
